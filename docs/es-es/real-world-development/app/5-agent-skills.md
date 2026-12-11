@@ -29,6 +29,8 @@ Las habilidades de agente reúnen instrucciones de tareas reutilizables, scripts
 
 Las habilidades pueden residir en la carpeta `.github/skills` de un proyecto para convertirse en un recurso del repositorio que el resto del equipo pueda compartir y reutilizar, o en la carpeta raíz de Copilot, que suele ser `~/.copilot/skills`.
 
+Exploremos la habilidad que el equipo de Tailspin Toys creó para ejecutar pruebas unitarias, lint y comprobaciones de tipos: `quality-checks`.
+
 ## Explorar la habilidad
 
 1. Si todavía no tienes abierto un lienzo **Files**, selecciona **+** en el panel de revisión y, después, **File**.
